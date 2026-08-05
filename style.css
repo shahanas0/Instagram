@@ -1,0 +1,308 @@
+*{
+    box-sizing: border-box;
+    font-family: "Trirong", serif;
+}
+body{
+    justify-content: center;
+    margin: 0;
+}
+
+.content{
+    display: flex;
+}
+
+.left{
+    width: 60%;
+    padding: 70px;
+    background-color: rgb(25, 25, 25);
+    color: white;
+}
+
+.sub{
+    text-align: center;
+}
+
+.images{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    position: relative;
+}
+
+.img1{
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    border: 5px white solid;
+    box-shadow: 0 20px 30px white ;
+}
+
+.img2{
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    border: 5px white solid;
+    box-shadow: 0 20px 30px white ;
+}
+
+.img3{
+    z-index: 2;
+    top: 400px;
+    left: 350px;
+    position: absolute;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    border: 5px black solid;
+    box-shadow: 0 20px 30px black ;
+}
+
+.left .fa-instagram{
+    font-size: 100px;
+    text-align: left;
+    color: rgb(254, 107, 132);
+}
+
+.left h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+span{
+    color: rgb(153, 30, 205);
+}
+
+.right{
+    background-color: #333;
+    padding: 50px;
+    width: 40%;
+    border-left: grey solid 1px;
+    color: white;
+}
+
+form{
+    text-align: center;
+    margin-top: 50px;
+}
+
+input[type="text"],[type="password"]{
+    padding: 20px;
+    width: 90%;
+    border: grey solid 1px;
+    border-radius: 10px;
+    outline: none;
+    background-color: #333;
+    font-size: 17px;
+}
+
+input[type="text"]:hover,[type="password"]:hover{
+    border: rgb(64, 64, 255) solid 1px;
+    color: white;
+}
+
+.login{
+    width:90%;
+    border:none;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 17px;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(64, 64, 255);
+}
+
+.login:hover{
+    background-color: rgb(14, 14, 126);
+}
+
+a{
+    color: white;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.facebook{
+    margin-top: 30px;
+    width:90%;
+    border:1px solid grey;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 17px;
+    color: white;
+    font-weight: bold;
+    background-color: #333;
+}
+
+.facebook:hover,.new:hover{
+    background-color: grey;
+}
+
+.fa-facebook{
+    color: rgb(98, 98, 250);
+    font-size: 20px;
+}
+
+.new{
+    width:90%;
+    border:1px solid rgb(78, 78, 244);
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 17px;
+    color: rgb(135, 135, 219);
+    font-weight: bold;
+    background-color: #333;
+}
+
+.new a{
+    color: rgb(85, 85, 237);
+}
+
+.meta{
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 8px; 
+}
+
+.fa-meta{
+    font-size: 20px;
+}
+
+/* ------------------------------------------forgot_password--------------------------------------------- */
+
+
+body{
+    font-family: "Trirong", serif;
+    background-color: black;
+    color: white;
+}
+.forgotpass{
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    align-items: center;
+}
+
+.forgotpass a{
+    color: white;
+    font-size: 20px;
+}
+
+.fa-arrow-left{
+    font-size: 30px;
+    padding: 30px;
+}
+
+.forgotpass .link{
+    color: rgb(78, 78, 244);
+}
+
+.forgotpass input[type="text"]{
+    background-color: black;
+    color: white;
+    border: 2px solid ;
+}
+
+.continue{
+    padding: 10px;
+    width: 80%;
+    background-color: rgb(78, 78, 244);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 20px;
+}
+
+/* ----------------------------------------------sign_in--------------------------------------------- */
+
+body{
+    font-family: "Trirong", serif;
+    background-color: black;
+    color: white;
+}
+
+.signin{
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    align-items: center;   
+}
+
+.signin_meta{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 8px;     
+}
+
+.birthday{
+    display: flex;
+    gap: 10px;
+}
+
+select{
+    padding: 20px;
+    border-radius: 20px;
+    width: 50%;
+    background-color: #333;
+    color: white;
+}
+
+.submit_signin{
+    padding: 10px;
+    width: 80%;
+    background-color: rgb(78, 78, 244);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 20px;
+    margin-left:100px;
+}
+
+.submit_signin:hover{
+    background-color: rgb(14, 14, 128);
+}
+
+.have{
+    width:80%;
+    border:1px solid #333;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 17px;
+    color: rgb(135, 135, 219);
+    font-weight: bold;
+    background-color: #333;
+    margin-bottom:200px ;
+    margin-left:100px;
+}
+
+.have:hover{
+    background-color: rgb(74, 74, 74);
+}
+
+.name{
+    padding: 20px;
+    width: 90%;
+    border: 1px solid grey;
+    border-radius: 10px;
+    outline: none;
+    background-color: #333;
+    font-size: 17px;
+    margin-left: 60px;
+    color: white; /* important */
+}
+
+.eee{
+    padding-LEFT:600PX ;
+}
+
+.second{
+    border-top: grey solid 1px;
+}
+
+.second p{
+    text-align: center;
+    padding: 50px 60px;
+}
+
